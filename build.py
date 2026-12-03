@@ -107,7 +107,7 @@ STORIES = [
     ("Europe", "UK", "UK to scrap some jury trials", None, None, False),
     ("Europe", "UK", "Two held over Iranian intelligence", None, None, False),
     ("Europe", "RUSSIA", "Putin digs in: \u2018no compromise\u2019", None, None, False),
-    ("Europe", "VATICAN", "SSPX bishops stay excommunicated", None, None, False),
+    ("Europe", "VATICAN", "SSPX bishops excommunicated", None, None, False),
     ("North America", "USA", "Court split on assault-weapons bans", None, None, False),
     ("North America", "USA", "Schumer re-elected majority leader", None, None, False),
     ("North America", "USA", "U.S. halts applications for 19 nations", None, None, False),
